@@ -784,3 +784,5 @@ ROI = (Revenue - Investment) / Investment × 100% = 6,890%
 **Dibuat dengan ❤️ Dan terimakasih banyak Pak M. Iqbal Habibie, S.Kom, MT, Ph.D,**
 
 Created By Riki Setiyo Pambudi
+
+Run : run : python -m streamlit run app.py
